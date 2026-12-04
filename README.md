@@ -1,6 +1,6 @@
 # Metabolica: food → nutrient → molecule
 
-**Live:** <https://dhilipkumar99.github.io/understandingfood/>
+**Live:** <https://understandingfood.cic-dc.com> · <https://dhilipkumar99.github.io/understandingfood/>
 
 Pick a food, see what's in it, and follow each nutrient through a holographic body to
 the molecules it becomes and how they leave you (breath, urine, feces, sweat) or where they're stored.
@@ -30,7 +30,7 @@ npm test           # data-contract + search tests
 npm run build      # static site in dist/ (relative base, deployable anywhere)
 ```
 
-Every push to `main` is tested, built and deployed to GitHub Pages by `.github/workflows/deploy.yml`.
+Every push to `main` deploys twice: GitHub Pages through `.github/workflows/deploy.yml` (tests, then build), and Vercel through its Git integration, which serves `understandingfood.cic-dc.com`.
 
 For live search, add a free key from <https://fdc.nal.usda.gov/api-key-signup> under ⚙ Settings. The shared `DEMO_KEY` is limited to a few requests an hour. The key is kept in `localStorage`.
 

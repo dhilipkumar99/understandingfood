@@ -3,3 +3,5 @@ dist
 .DS_Store
 tools/.pubchem-cache.json
 __pycache__
+.vercel
+.env*
