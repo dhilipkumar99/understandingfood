@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metabolica: food → molecule explorer</title>
+    <meta name="description" content="Pick a food, see its nutrients from USDA FoodData Central, and follow each one through a holographic body to the molecules it becomes." />
+    <meta name="theme-color" content="#03060d" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧬</text></svg>" />
+  </head>
+  <body>
+    <div id="stage" class="hx-stage" aria-label="3D body view"></div>
+    <div class="hx-scanlines" aria-hidden="true"></div>
+    <div class="hx-vignette" aria-hidden="true"></div>
+
+    <header class="hx-top">
+      <div class="hx-brand">
+        <div class="hx-logo" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div>
+          <h1>METABOLICA</h1>
+          <p>food <b>→</b> nutrient <b>→</b> molecule</p>
+        </div>
+      </div>
+      <div class="hx-status" id="status"><i></i><span>Initialising…</span></div>
+      <nav class="hx-actions">
+        <button class="hx-icon" id="btn-view" title="Reset view (R)" aria-label="Reset view">⟲</button>
+        <button class="hx-icon" id="btn-help" title="Help (?)" aria-label="Help">?</button>
+        <button class="hx-icon" id="btn-settings" title="Data settings" aria-label="Settings">⚙</button>
+      </nav>
+    </header>
+
+    <aside class="hx-panel hx-left" id="left" aria-label="Food selection"></aside>
+    <aside class="hx-panel hx-right" id="right" aria-label="Nutrient breakdown"></aside>
+
+    <section class="hx-timeline" id="timeline" aria-label="Metabolic sequence"></section>
+
+    <div class="hx-pop" id="pop" role="dialog" hidden></div>
+
+    <div class="hx-modal" id="modal" hidden>
+      <div class="hx-modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
+    </div>
+
+    <div class="hx-boot" id="boot">
+      <div class="hx-boot-ring"><span></span><span></span><span></span></div>
+      <div class="hx-boot-text">
+        <b>METABOLICA</b>
+        <span id="boot-msg">Loading USDA FoodData Central · SR Legacy</span>
+        <div class="hx-boot-bar"><i id="boot-bar"></i></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

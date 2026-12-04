@@ -1,0 +1,1372 @@
+{
+ "acehc": {
+  "name": "α-CEHC",
+  "kind": "molecule",
+  "cid": 9943542,
+  "formula": "C16H22O4",
+  "mw": 278.34,
+  "hmdb": "HMDB0001518"
+ },
+ "acetaldehyde": {
+  "name": "Acetaldehyde",
+  "kind": "molecule",
+  "cid": 177,
+  "formula": "C2H4O",
+  "mw": 44.05,
+  "hmdb": "HMDB0000990"
+ },
+ "acetate": {
+  "name": "Acetate",
+  "kind": "molecule",
+  "cid": 176,
+  "formula": "C2H4O2",
+  "mw": 60.05,
+  "hmdb": "HMDB0000042"
+ },
+ "acetoacetate": {
+  "name": "Acetoacetate",
+  "kind": "molecule",
+  "cid": 96,
+  "formula": "C4H6O3",
+  "mw": 102.09,
+  "hmdb": "HMDB0000060"
+ },
+ "acetone": {
+  "name": "Acetone",
+  "kind": "molecule",
+  "cid": 180,
+  "formula": "C3H6O",
+  "mw": 58.08,
+  "hmdb": "HMDB0001659"
+ },
+ "acetylcholine": {
+  "name": "Acetylcholine",
+  "kind": "molecule",
+  "cid": 187,
+  "formula": "C7H16NO2+",
+  "mw": 146.21,
+  "hmdb": "HMDB0000895"
+ },
+ "acetylcoa": {
+  "name": "Acetyl-CoA",
+  "kind": "molecule",
+  "cid": 444493,
+  "formula": "C23H38N7O17P3S",
+  "mw": 809.6,
+  "hmdb": "HMDB0001206"
+ },
+ "akg": {
+  "name": "α-Ketoglutarate",
+  "kind": "molecule",
+  "cid": 51,
+  "formula": "C5H6O5",
+  "mw": 146.1,
+  "hmdb": "HMDB0000208"
+ },
+ "alacid": {
+  "name": "α-Linolenic acid (ALA, ω-3)",
+  "kind": "molecule",
+  "cid": 5280934,
+  "formula": "C18H30O2",
+  "mw": 278.4,
+  "hmdb": "HMDB0001388"
+ },
+ "alanine": {
+  "name": "L-Alanine",
+  "kind": "molecule",
+  "cid": 5950,
+  "formula": "C3H7NO2",
+  "mw": 89.09,
+  "hmdb": "HMDB0000161"
+ },
+ "ammonia": {
+  "name": "Ammonia / ammonium",
+  "kind": "molecule",
+  "cid": 222,
+  "formula": "H3N",
+  "mw": 17.031,
+  "hmdb": "HMDB0000051"
+ },
+ "arachidonicacid": {
+  "name": "Arachidonic acid (ω-6)",
+  "kind": "molecule",
+  "cid": 444899,
+  "formula": "C20H32O2",
+  "mw": 304.5,
+  "hmdb": "HMDB0001043"
+ },
+ "arginine": {
+  "name": "L-Arginine",
+  "kind": "molecule",
+  "cid": 6322,
+  "formula": "C6H14N4O2",
+  "mw": 174.2,
+  "hmdb": "HMDB0000517"
+ },
+ "ascorbicacid": {
+  "name": "Ascorbic acid",
+  "kind": "molecule",
+  "cid": 54670067,
+  "formula": "C6H8O6",
+  "mw": 176.12,
+  "hmdb": "HMDB0000044"
+ },
+ "asparagine": {
+  "name": "L-Asparagine",
+  "kind": "molecule",
+  "cid": 6267,
+  "formula": "C4H8N2O3",
+  "mw": 132.12,
+  "hmdb": "HMDB0000168"
+ },
+ "aspartate": {
+  "name": "L-Aspartate",
+  "kind": "molecule",
+  "cid": 5960,
+  "formula": "C4H7NO4",
+  "mw": 133.1,
+  "hmdb": "HMDB0000191"
+ },
+ "atp": {
+  "name": "ATP",
+  "kind": "molecule",
+  "cid": 5957,
+  "formula": "C10H16N5O13P3",
+  "mw": 507.18,
+  "hmdb": "HMDB0000538"
+ },
+ "betacarotene": {
+  "name": "β-Carotene",
+  "kind": "molecule",
+  "cid": 5280489,
+  "formula": "C40H56",
+  "mw": 536.9,
+  "hmdb": "HMDB0000561"
+ },
+ "betaine": {
+  "name": "Betaine",
+  "kind": "molecule",
+  "cid": 247,
+  "formula": "C5H11NO2",
+  "mw": 117.15,
+  "hmdb": "HMDB0000043"
+ },
+ "bilirubin": {
+  "name": "Bilirubin",
+  "kind": "molecule",
+  "cid": 5280352,
+  "formula": "C33H36N4O6",
+  "mw": 584.7,
+  "hmdb": "HMDB0000054"
+ },
+ "biliverdin": {
+  "name": "Biliverdin",
+  "kind": "molecule",
+  "cid": 5280353,
+  "formula": "C33H34N4O6",
+  "mw": 582.6,
+  "hmdb": "HMDB0001008"
+ },
+ "bodyprotein": {
+  "name": "Body proteins",
+  "kind": "macro"
+ },
+ "bolus": {
+  "name": "Food bolus",
+  "kind": "macro"
+ },
+ "butyrate": {
+  "name": "Butyrate",
+  "kind": "molecule",
+  "cid": 264,
+  "formula": "C4H8O2",
+  "mw": 88.11,
+  "hmdb": "HMDB0000039"
+ },
+ "caffeine": {
+  "name": "Caffeine",
+  "kind": "molecule",
+  "cid": 2519,
+  "formula": "C8H10N4O2",
+  "mw": 194.19,
+  "hmdb": "HMDB0001847"
+ },
+ "calcidiol": {
+  "name": "Calcidiol · 25(OH)D₃",
+  "kind": "molecule",
+  "cid": 5283731,
+  "formula": "C27H44O2",
+  "mw": 400.6,
+  "hmdb": "HMDB0003550"
+ },
+ "calcitriol": {
+  "name": "Calcitriol · 1,25(OH)₂D₃",
+  "kind": "molecule",
+  "cid": 5280453,
+  "formula": "C27H44O3",
+  "mw": 416.6,
+  "hmdb": "HMDB0001903"
+ },
+ "calcitroicacid": {
+  "name": "Calcitroic acid",
+  "kind": "molecule",
+  "cid": 9547273,
+  "formula": "C23H34O4",
+  "mw": 374.5
+ },
+ "calcium": {
+  "name": "Calcium (Ca²⁺)",
+  "kind": "ion",
+  "cid": 271,
+  "formula": "Ca+2",
+  "mw": 40.08,
+  "hmdb": "HMDB0000464"
+ },
+ "carnitine": {
+  "name": "L-Carnitine",
+  "kind": "molecule",
+  "cid": 10917,
+  "formula": "C7H15NO3",
+  "mw": 161.2,
+  "hmdb": "HMDB0000062"
+ },
+ "carnosine": {
+  "name": "Carnosine",
+  "kind": "molecule",
+  "cid": 439224,
+  "formula": "C9H14N4O3",
+  "mw": 226.23,
+  "hmdb": "HMDB0000033"
+ },
+ "cdca": {
+  "name": "Chenodeoxycholic acid",
+  "kind": "molecule",
+  "cid": 10133,
+  "formula": "C24H40O4",
+  "mw": 392.6,
+  "hmdb": "HMDB0000518"
+ },
+ "ceramide": {
+  "name": "Ceramides",
+  "kind": "class"
+ },
+ "cholecalciferol": {
+  "name": "Cholecalciferol (D₃)",
+  "kind": "molecule",
+  "cid": 5280795,
+  "formula": "C27H44O",
+  "mw": 384.6,
+  "hmdb": "HMDB0000876"
+ },
+ "cholesterol": {
+  "name": "Cholesterol",
+  "kind": "molecule",
+  "cid": 5997,
+  "formula": "C27H46O",
+  "mw": 386.7,
+  "hmdb": "HMDB0000067"
+ },
+ "cholicacid": {
+  "name": "Cholic acid",
+  "kind": "molecule",
+  "cid": 221493,
+  "formula": "C24H40O5",
+  "mw": 408.6,
+  "hmdb": "HMDB0000619"
+ },
+ "choline": {
+  "name": "Choline",
+  "kind": "molecule",
+  "cid": 305,
+  "formula": "C5H14NO+",
+  "mw": 104.17,
+  "hmdb": "HMDB0000097"
+ },
+ "chylomicron": {
+  "name": "Chylomicrons",
+  "kind": "macro"
+ },
+ "citrate": {
+  "name": "Citrate",
+  "kind": "molecule",
+  "cid": 311,
+  "formula": "C6H8O7",
+  "mw": 192.12,
+  "hmdb": "HMDB0000094"
+ },
+ "citrulline": {
+  "name": "L-Citrulline",
+  "kind": "molecule",
+  "cid": 9750,
+  "formula": "C6H13N3O3",
+  "mw": 175.19,
+  "hmdb": "HMDB0000904"
+ },
+ "co2": {
+  "name": "Carbon dioxide",
+  "kind": "molecule",
+  "cid": 280,
+  "formula": "CO2",
+  "mw": 44.009,
+  "hmdb": "HMDB0001967"
+ },
+ "cobalamin": {
+  "name": "Cobalamin (B12)",
+  "kind": "molecule",
+  "cid": 166596686,
+  "formula": "C63H88CoN14O14P",
+  "mw": 1355.4
+ },
+ "coprostanol": {
+  "name": "Coprostanol",
+  "kind": "molecule",
+  "cid": 221122,
+  "formula": "C27H48O",
+  "mw": 388.7,
+  "hmdb": "HMDB0000577"
+ },
+ "cortisol": {
+  "name": "Cortisol",
+  "kind": "molecule",
+  "cid": 5754,
+  "formula": "C21H30O5",
+  "mw": 362.5,
+  "hmdb": "HMDB0000063"
+ },
+ "creatine": {
+  "name": "Creatine",
+  "kind": "molecule",
+  "cid": 586,
+  "formula": "C4H9N3O2",
+  "mw": 131.13,
+  "hmdb": "HMDB0000064"
+ },
+ "creatinine": {
+  "name": "Creatinine",
+  "kind": "molecule",
+  "cid": 588,
+  "formula": "C4H7N3O",
+  "mw": 113.12,
+  "hmdb": "HMDB0000562"
+ },
+ "cysteine": {
+  "name": "L-Cysteine",
+  "kind": "molecule",
+  "cid": 5862,
+  "formula": "C3H7NO2S",
+  "mw": 121.16,
+  "hmdb": "HMDB0000574"
+ },
+ "dag": {
+  "name": "Diacylglycerols",
+  "kind": "class"
+ },
+ "dehydroascorbicacid": {
+  "name": "Dehydroascorbic acid",
+  "kind": "molecule",
+  "cid": 440667,
+  "formula": "C6H6O6",
+  "mw": 174.11,
+  "hmdb": "HMDB0001264"
+ },
+ "deoxycholicacid": {
+  "name": "Deoxycholic acid",
+  "kind": "molecule",
+  "cid": 222528,
+  "formula": "C24H40O4",
+  "mw": 392.6,
+  "hmdb": "HMDB0000626"
+ },
+ "dextrins": {
+  "name": "α-Limit dextrins",
+  "kind": "class"
+ },
+ "dha": {
+  "name": "DHA (ω-3)",
+  "kind": "molecule",
+  "cid": 445580,
+  "formula": "C22H32O2",
+  "mw": 328.5,
+  "hmdb": "HMDB0002183"
+ },
+ "dopamine": {
+  "name": "Dopamine",
+  "kind": "molecule",
+  "cid": 681,
+  "formula": "C8H11NO2",
+  "mw": 153.18,
+  "hmdb": "HMDB0000073"
+ },
+ "elaidicacid": {
+  "name": "Elaidic acid",
+  "kind": "molecule",
+  "cid": 637517,
+  "formula": "C18H34O2",
+  "mw": 282.5,
+  "hmdb": "HMDB0000573"
+ },
+ "epa": {
+  "name": "EPA (ω-3)",
+  "kind": "molecule",
+  "cid": 5282847,
+  "formula": "C20H30O2",
+  "mw": 302.5,
+  "hmdb": "HMDB0001999"
+ },
+ "etg": {
+  "name": "Ethyl glucuronide",
+  "kind": "molecule",
+  "cid": 18392195,
+  "formula": "C8H14O7",
+  "mw": 222.19,
+  "hmdb": "HMDB0010325"
+ },
+ "ethanol": {
+  "name": "Ethanol",
+  "kind": "molecule",
+  "cid": 702,
+  "formula": "C2H6O",
+  "mw": 46.07,
+  "hmdb": "HMDB0000108"
+ },
+ "f1p": {
+  "name": "Fructose-1-phosphate",
+  "kind": "molecule",
+  "cid": 65246,
+  "formula": "C6H13O9P",
+  "mw": 260.14,
+  "hmdb": "HMDB0001076"
+ },
+ "fad": {
+  "name": "FAD",
+  "kind": "molecule",
+  "cid": 643975,
+  "formula": "C27H33N9O15P2",
+  "mw": 785.5,
+  "hmdb": "HMDB0001248"
+ },
+ "fattyacid": {
+  "name": "Free fatty acids",
+  "kind": "class"
+ },
+ "ferritin": {
+  "name": "Ferritin (iron store)",
+  "kind": "macro"
+ },
+ "fibergel": {
+  "name": "Viscous fiber gel",
+  "kind": "macro"
+ },
+ "fmn": {
+  "name": "FMN",
+  "kind": "molecule",
+  "cid": 643976,
+  "formula": "C17H21N4O9P",
+  "mw": 456.3,
+  "hmdb": "HMDB0001520"
+ },
+ "folicacid": {
+  "name": "Folate / folic acid",
+  "kind": "molecule",
+  "cid": 135398658,
+  "formula": "C19H19N7O6",
+  "mw": 441.4,
+  "hmdb": "HMDB0000121"
+ },
+ "fructose": {
+  "name": "Fructose",
+  "kind": "molecule",
+  "cid": 2723872,
+  "formula": "C6H12O6",
+  "mw": 180.16,
+  "hmdb": "HMDB0000660"
+ },
+ "fumarate": {
+  "name": "Fumarate",
+  "kind": "molecule",
+  "cid": 444972,
+  "formula": "C4H4O4",
+  "mw": 116.07,
+  "hmdb": "HMDB0000134"
+ },
+ "g6p": {
+  "name": "Glucose-6-phosphate",
+  "kind": "molecule",
+  "cid": 5958,
+  "formula": "C6H13O9P",
+  "mw": 260.14,
+  "hmdb": "HMDB0001401"
+ },
+ "gaba": {
+  "name": "GABA",
+  "kind": "molecule",
+  "cid": 119,
+  "formula": "C4H9NO2",
+  "mw": 103.12,
+  "hmdb": "HMDB0000112"
+ },
+ "galactose": {
+  "name": "Galactose",
+  "kind": "molecule",
+  "cid": 6036,
+  "formula": "C6H12O6",
+  "mw": 180.16,
+  "hmdb": "HMDB0000143"
+ },
+ "glucose": {
+  "name": "Glucose",
+  "kind": "molecule",
+  "cid": 5793,
+  "formula": "C6H12O6",
+  "mw": 180.16,
+  "hmdb": "HMDB0000122"
+ },
+ "glutamate": {
+  "name": "L-Glutamate",
+  "kind": "molecule",
+  "cid": 33032,
+  "formula": "C5H9NO4",
+  "mw": 147.13,
+  "hmdb": "HMDB0000148"
+ },
+ "glutamine": {
+  "name": "L-Glutamine",
+  "kind": "molecule",
+  "cid": 5961,
+  "formula": "C5H10N2O3",
+  "mw": 146.14,
+  "hmdb": "HMDB0000641"
+ },
+ "glutathione": {
+  "name": "Glutathione",
+  "kind": "molecule",
+  "cid": 124886,
+  "formula": "C10H17N3O6S",
+  "mw": 307.33,
+  "hmdb": "HMDB0000125"
+ },
+ "glycerol": {
+  "name": "Glycerol",
+  "kind": "molecule",
+  "cid": 753,
+  "formula": "C3H8O3",
+  "mw": 92.09,
+  "hmdb": "HMDB0000131"
+ },
+ "glycine": {
+  "name": "Glycine",
+  "kind": "molecule",
+  "cid": 750,
+  "formula": "C2H5NO2",
+  "mw": 75.07,
+  "hmdb": "HMDB0000123"
+ },
+ "glycocholicacid": {
+  "name": "Glycocholic acid",
+  "kind": "molecule",
+  "cid": 10140,
+  "formula": "C26H43NO6",
+  "mw": 465.6,
+  "hmdb": "HMDB0000138"
+ },
+ "glycogen": {
+  "name": "Glycogen",
+  "kind": "macro"
+ },
+ "h2": {
+  "name": "Hydrogen gas",
+  "kind": "molecule",
+  "cid": 783,
+  "formula": "H2",
+  "mw": 2.016,
+  "hmdb": "HMDB0001362"
+ },
+ "h2s": {
+  "name": "Hydrogen sulfide",
+  "kind": "molecule",
+  "cid": 402,
+  "formula": "H2S",
+  "mw": 34.08,
+  "hmdb": "HMDB0003276"
+ },
+ "hdl": {
+  "name": "HDL particles",
+  "kind": "macro"
+ },
+ "heme": {
+  "name": "Heme",
+  "kind": "molecule",
+  "cid": 53356674,
+  "formula": "C34H32FeN4O4",
+  "mw": 614.5
+ },
+ "hemoglobin": {
+  "name": "Hemoglobin",
+  "kind": "macro"
+ },
+ "hepcidin": {
+  "name": "Hepcidin",
+  "kind": "macro"
+ },
+ "histamine": {
+  "name": "Histamine",
+  "kind": "molecule",
+  "cid": 774,
+  "formula": "C5H9N3",
+  "mw": 111.15,
+  "hmdb": "HMDB0000870"
+ },
+ "histidine": {
+  "name": "L-Histidine",
+  "kind": "molecule",
+  "cid": 6274,
+  "formula": "C6H9N3O2",
+  "mw": 155.15,
+  "hmdb": "HMDB0000177"
+ },
+ "hmb": {
+  "name": "HMB",
+  "kind": "molecule",
+  "cid": 69362,
+  "formula": "C5H10O3",
+  "mw": 118.13,
+  "hmdb": "HMDB0000754"
+ },
+ "hne": {
+  "name": "4-Hydroxynonenal",
+  "kind": "molecule",
+  "cid": 5283344,
+  "formula": "C9H16O2",
+  "mw": 156.22,
+  "hmdb": "HMDB0004362"
+ },
+ "homocysteine": {
+  "name": "Homocysteine",
+  "kind": "molecule",
+  "cid": 91552,
+  "formula": "C4H9NO2S",
+  "mw": 135.19,
+  "hmdb": "HMDB0000742"
+ },
+ "hydroxyapatite": {
+  "name": "Hydroxyapatite",
+  "kind": "macro"
+ },
+ "hydroxyproline": {
+  "name": "Hydroxyproline",
+  "kind": "molecule",
+  "cid": 5810,
+  "formula": "C5H9NO3",
+  "mw": 131.13,
+  "hmdb": "HMDB0000725"
+ },
+ "indole": {
+  "name": "Indole",
+  "kind": "molecule",
+  "cid": 798,
+  "formula": "C8H7N",
+  "mw": 117.15,
+  "hmdb": "HMDB0000738"
+ },
+ "indoxylsulfate": {
+  "name": "Indoxyl sulfate",
+  "kind": "molecule",
+  "cid": 10258,
+  "formula": "C8H7NO4S",
+  "mw": 213.21,
+  "hmdb": "HMDB0000682"
+ },
+ "insulin": {
+  "name": "Insulin",
+  "kind": "macro"
+ },
+ "iron": {
+  "name": "Iron (Fe²⁺/Fe³⁺)",
+  "kind": "ion",
+  "cid": 23925,
+  "formula": "Fe",
+  "mw": 55.84
+ },
+ "isoleucine": {
+  "name": "L-Isoleucine",
+  "kind": "molecule",
+  "cid": 6306,
+  "formula": "C6H13NO2",
+  "mw": 131.17,
+  "hmdb": "HMDB0000172"
+ },
+ "isovalerate": {
+  "name": "Isovalerate (BCFA)",
+  "kind": "molecule",
+  "cid": 10430,
+  "formula": "C5H10O2",
+  "mw": 102.13,
+  "hmdb": "HMDB0000718"
+ },
+ "ketonebhb": {
+  "name": "β-Hydroxybutyrate",
+  "kind": "molecule",
+  "cid": 441,
+  "formula": "C4H8O3",
+  "mw": 104.1,
+  "hmdb": "HMDB0000011"
+ },
+ "kynurenine": {
+  "name": "Kynurenine",
+  "kind": "molecule",
+  "cid": 161166,
+  "formula": "C10H12N2O3",
+  "mw": 208.21,
+  "hmdb": "HMDB0000684"
+ },
+ "lactate": {
+  "name": "Lactate",
+  "kind": "molecule",
+  "cid": 107689,
+  "formula": "C3H6O3",
+  "mw": 90.08,
+  "hmdb": "HMDB0000190"
+ },
+ "ldl": {
+  "name": "LDL particles",
+  "kind": "macro"
+ },
+ "leucine": {
+  "name": "L-Leucine",
+  "kind": "molecule",
+  "cid": 6106,
+  "formula": "C6H13NO2",
+  "mw": 131.17,
+  "hmdb": "HMDB0000687"
+ },
+ "linoleicacid": {
+  "name": "Linoleic acid (ω-6)",
+  "kind": "molecule",
+  "cid": 5280450,
+  "formula": "C18H32O2",
+  "mw": 280.4,
+  "hmdb": "HMDB0000673"
+ },
+ "lithocholicacid": {
+  "name": "Lithocholic acid",
+  "kind": "molecule",
+  "cid": 9903,
+  "formula": "C24H40O3",
+  "mw": 376.6,
+  "hmdb": "HMDB0000761"
+ },
+ "lysine": {
+  "name": "L-Lysine",
+  "kind": "molecule",
+  "cid": 5962,
+  "formula": "C6H14N2O2",
+  "mw": 146.19,
+  "hmdb": "HMDB0000182"
+ },
+ "mag": {
+  "name": "2-Monoacylglycerols",
+  "kind": "class"
+ },
+ "magnesium": {
+  "name": "Magnesium (Mg²⁺)",
+  "kind": "ion",
+  "cid": 888,
+  "formula": "Mg+2",
+  "mw": 24.305,
+  "hmdb": "HMDB0000547"
+ },
+ "maltose": {
+  "name": "Maltose",
+  "kind": "molecule",
+  "cid": 439186,
+  "formula": "C12H22O11",
+  "mw": 342.3,
+  "hmdb": "HMDB0000163"
+ },
+ "mda": {
+  "name": "Malondialdehyde",
+  "kind": "molecule",
+  "cid": 10964,
+  "formula": "C3H4O2",
+  "mw": 72.06,
+  "hmdb": "HMDB0006112"
+ },
+ "melanin": {
+  "name": "Melanin",
+  "kind": "macro"
+ },
+ "melatonin": {
+  "name": "Melatonin",
+  "kind": "molecule",
+  "cid": 896,
+  "formula": "C13H16N2O2",
+  "mw": 232.28,
+  "hmdb": "HMDB0001389"
+ },
+ "menaquinone4": {
+  "name": "Menaquinone-4 (K₂)",
+  "kind": "molecule",
+  "cid": 5282367,
+  "formula": "C31H40O2",
+  "mw": 444.6,
+  "hmdb": "HMDB0030017"
+ },
+ "methane": {
+  "name": "Methane",
+  "kind": "molecule",
+  "cid": 297,
+  "formula": "CH4",
+  "mw": 16.043,
+  "hmdb": "HMDB0002714"
+ },
+ "methionine": {
+  "name": "L-Methionine",
+  "kind": "molecule",
+  "cid": 6137,
+  "formula": "C5H11NO2S",
+  "mw": 149.21,
+  "hmdb": "HMDB0000696"
+ },
+ "methyluricacid1": {
+  "name": "1-Methyluric acid",
+  "kind": "molecule",
+  "cid": 69726,
+  "formula": "C6H6N4O3",
+  "mw": 182.14,
+  "hmdb": "HMDB0003099"
+ },
+ "methylxanthine1": {
+  "name": "1-Methylxanthine",
+  "kind": "molecule",
+  "cid": 80220,
+  "formula": "C6H6N4O2",
+  "mw": 166.14,
+  "hmdb": "HMDB0010738"
+ },
+ "mma": {
+  "name": "Methylmalonic acid",
+  "kind": "molecule",
+  "cid": 487,
+  "formula": "C4H6O4",
+  "mw": 118.09,
+  "hmdb": "HMDB0000202"
+ },
+ "mnam": {
+  "name": "N1-Methylnicotinamide",
+  "kind": "molecule",
+  "cid": 457,
+  "formula": "C7H9N2O+",
+  "mw": 137.16,
+  "hmdb": "HMDB0000699"
+ },
+ "mthf": {
+  "name": "5-Methyltetrahydrofolate",
+  "kind": "molecule",
+  "cid": 135415868,
+  "formula": "C20H25N7O6",
+  "mw": 459.5
+ },
+ "nad": {
+  "name": "NAD⁺",
+  "kind": "molecule",
+  "cid": 5892,
+  "formula": "C21H27N7O14P2",
+  "mw": 663.4,
+  "hmdb": "HMDB0000902"
+ },
+ "nicotinamide": {
+  "name": "Nicotinamide",
+  "kind": "molecule",
+  "cid": 936,
+  "formula": "C6H6N2O",
+  "mw": 122.12,
+  "hmdb": "HMDB0001406"
+ },
+ "no": {
+  "name": "Nitric oxide",
+  "kind": "molecule",
+  "cid": 145068,
+  "formula": "NO",
+  "mw": 30.006,
+  "hmdb": "HMDB0003378"
+ },
+ "norepinephrine": {
+  "name": "Norepinephrine",
+  "kind": "molecule",
+  "cid": 439260,
+  "formula": "C8H11NO3",
+  "mw": 169.18,
+  "hmdb": "HMDB0000216"
+ },
+ "oleicacid": {
+  "name": "Oleic acid (ω-9)",
+  "kind": "molecule",
+  "cid": 445639,
+  "formula": "C18H34O2",
+  "mw": 282.5,
+  "hmdb": "HMDB0000207"
+ },
+ "oligopeptides": {
+  "name": "Oligopeptides",
+  "kind": "class"
+ },
+ "ornithine": {
+  "name": "L-Ornithine",
+  "kind": "molecule",
+  "cid": 6262,
+  "formula": "C5H12N2O2",
+  "mw": 132.16,
+  "hmdb": "HMDB0000214"
+ },
+ "oxalate": {
+  "name": "Oxalate",
+  "kind": "molecule",
+  "cid": 971,
+  "formula": "C2H2O4",
+  "mw": 90.03,
+  "hmdb": "HMDB0002329"
+ },
+ "oxaloacetate": {
+  "name": "Oxaloacetate",
+  "kind": "molecule",
+  "cid": 970,
+  "formula": "C4H4O5",
+  "mw": 132.07,
+  "hmdb": "HMDB0000223"
+ },
+ "palmiticacid": {
+  "name": "Palmitic acid (C16:0)",
+  "kind": "molecule",
+  "cid": 985,
+  "formula": "C16H32O2",
+  "mw": 256.42,
+  "hmdb": "HMDB0000220"
+ },
+ "paraxanthine": {
+  "name": "Paraxanthine",
+  "kind": "molecule",
+  "cid": 4687,
+  "formula": "C7H8N4O2",
+  "mw": 180.16,
+  "hmdb": "HMDB0001860"
+ },
+ "pcresol": {
+  "name": "p-Cresol",
+  "kind": "molecule",
+  "cid": 2879,
+  "formula": "C7H8O",
+  "mw": 108.14,
+  "hmdb": "HMDB0001858"
+ },
+ "pcresylsulfate": {
+  "name": "p-Cresyl sulfate",
+  "kind": "molecule",
+  "cid": 4615423,
+  "formula": "C7H8O4S",
+  "mw": 188.2,
+  "hmdb": "HMDB0011635"
+ },
+ "pge2": {
+  "name": "Prostaglandin E₂",
+  "kind": "molecule",
+  "cid": 5280360,
+  "formula": "C20H32O5",
+  "mw": 352.5,
+  "hmdb": "HMDB0001220"
+ },
+ "phenylalanine": {
+  "name": "L-Phenylalanine",
+  "kind": "molecule",
+  "cid": 6140,
+  "formula": "C9H11NO2",
+  "mw": 165.19,
+  "hmdb": "HMDB0000159"
+ },
+ "phosphate": {
+  "name": "Phosphate",
+  "kind": "ion",
+  "cid": 1061,
+  "formula": "O4P-3",
+  "mw": 94.971
+ },
+ "phosphatidylcholine": {
+  "name": "Phosphatidylcholine",
+  "kind": "class"
+ },
+ "phosphocholine": {
+  "name": "Phosphocholine",
+  "kind": "molecule",
+  "cid": 1014,
+  "formula": "C5H15NO4P+",
+  "mw": 184.15,
+  "hmdb": "HMDB0001565"
+ },
+ "phylloquinone": {
+  "name": "Phylloquinone (K₁)",
+  "kind": "molecule",
+  "cid": 5284607,
+  "formula": "C31H46O2",
+  "mw": 450.7,
+  "hmdb": "HMDB0003555"
+ },
+ "plp": {
+  "name": "Pyridoxal 5′-phosphate",
+  "kind": "molecule",
+  "cid": 1051,
+  "formula": "C8H10NO6P",
+  "mw": 247.14,
+  "hmdb": "HMDB0001491"
+ },
+ "polypeptides": {
+  "name": "Polypeptides",
+  "kind": "class"
+ },
+ "potassium": {
+  "name": "Potassium (K⁺)",
+  "kind": "ion",
+  "cid": 813,
+  "formula": "K+",
+  "mw": 39.0983,
+  "hmdb": "HMDB0000586"
+ },
+ "pregnenolone": {
+  "name": "Pregnenolone",
+  "kind": "molecule",
+  "cid": 8955,
+  "formula": "C21H32O2",
+  "mw": 316.5,
+  "hmdb": "HMDB0000253"
+ },
+ "proline": {
+  "name": "L-Proline",
+  "kind": "molecule",
+  "cid": 145742,
+  "formula": "C5H9NO2",
+  "mw": 115.13,
+  "hmdb": "HMDB0000162"
+ },
+ "propionate": {
+  "name": "Propionate",
+  "kind": "molecule",
+  "cid": 1032,
+  "formula": "C3H6O2",
+  "mw": 74.08,
+  "hmdb": "HMDB0000237"
+ },
+ "pyridoxicacid": {
+  "name": "4-Pyridoxic acid",
+  "kind": "molecule",
+  "cid": 6723,
+  "formula": "C8H9NO4",
+  "mw": 183.16,
+  "hmdb": "HMDB0000017"
+ },
+ "pyridoxine": {
+  "name": "Pyridoxine (B6)",
+  "kind": "molecule",
+  "cid": 1054,
+  "formula": "C8H11NO3",
+  "mw": 169.18,
+  "hmdb": "HMDB0000239"
+ },
+ "pyruvate": {
+  "name": "Pyruvate",
+  "kind": "molecule",
+  "cid": 1060,
+  "formula": "C3H4O3",
+  "mw": 88.06,
+  "hmdb": "HMDB0000243"
+ },
+ "resolvin": {
+  "name": "Resolvin D1",
+  "kind": "molecule",
+  "cid": 44251266,
+  "formula": "C22H32O5",
+  "mw": 376.5
+ },
+ "retinal": {
+  "name": "11-cis-Retinal",
+  "kind": "molecule",
+  "cid": 5280490,
+  "formula": "C20H28O",
+  "mw": 284.4,
+  "hmdb": "HMDB0002152"
+ },
+ "retinoicacid": {
+  "name": "Retinoic acid",
+  "kind": "molecule",
+  "cid": 444795,
+  "formula": "C20H28O2",
+  "mw": 300.4,
+  "hmdb": "HMDB0001852"
+ },
+ "retinol": {
+  "name": "Retinol",
+  "kind": "molecule",
+  "cid": 445354,
+  "formula": "C20H30O",
+  "mw": 286.5,
+  "hmdb": "HMDB0000305"
+ },
+ "riboflavin": {
+  "name": "Riboflavin",
+  "kind": "molecule",
+  "cid": 493570,
+  "formula": "C17H20N4O6",
+  "mw": 376.4,
+  "hmdb": "HMDB0000244"
+ },
+ "sam": {
+  "name": "S-Adenosylmethionine",
+  "kind": "molecule",
+  "cid": 34755,
+  "formula": "C15H22N6O5S",
+  "mw": 398.4,
+  "hmdb": "HMDB0001185"
+ },
+ "serine": {
+  "name": "L-Serine",
+  "kind": "molecule",
+  "cid": 5951,
+  "formula": "C3H7NO3",
+  "mw": 105.09,
+  "hmdb": "HMDB0000187"
+ },
+ "serotonin": {
+  "name": "Serotonin",
+  "kind": "molecule",
+  "cid": 5202,
+  "formula": "C10H12N2O",
+  "mw": 176.21,
+  "hmdb": "HMDB0000259"
+ },
+ "sodium": {
+  "name": "Sodium (Na⁺)",
+  "kind": "ion",
+  "cid": 923,
+  "formula": "Na+",
+  "mw": 22.9897693,
+  "hmdb": "HMDB0000588"
+ },
+ "stearicacid": {
+  "name": "Stearic acid (C18:0)",
+  "kind": "molecule",
+  "cid": 5281,
+  "formula": "C18H36O2",
+  "mw": 284.5,
+  "hmdb": "HMDB0000827"
+ },
+ "stercobilin": {
+  "name": "Stercobilin",
+  "kind": "molecule",
+  "cid": 44457542,
+  "formula": "C33H46N4O6",
+  "mw": 594.7
+ },
+ "stoolbulk": {
+  "name": "Stool bulk & bacterial biomass",
+  "kind": "macro"
+ },
+ "succinylcoa": {
+  "name": "Succinyl-CoA",
+  "kind": "molecule",
+  "cid": 92133,
+  "formula": "C25H40N7O19P3S",
+  "mw": 867.6,
+  "hmdb": "HMDB0001022"
+ },
+ "sulfate": {
+  "name": "Sulfate",
+  "kind": "ion",
+  "cid": 1117,
+  "formula": "O4S-2",
+  "mw": 96.07
+ },
+ "taurine": {
+  "name": "Taurine",
+  "kind": "molecule",
+  "cid": 1123,
+  "formula": "C2H7NO3S",
+  "mw": 125.15,
+  "hmdb": "HMDB0000251"
+ },
+ "taurocholicacid": {
+  "name": "Taurocholic acid",
+  "kind": "molecule",
+  "cid": 6675,
+  "formula": "C26H45NO7S",
+  "mw": 515.7,
+  "hmdb": "HMDB0000036"
+ },
+ "testosterone": {
+  "name": "Testosterone",
+  "kind": "molecule",
+  "cid": 6013,
+  "formula": "C19H28O2",
+  "mw": 288.4,
+  "hmdb": "HMDB0000234"
+ },
+ "theobromine": {
+  "name": "Theobromine",
+  "kind": "molecule",
+  "cid": 5429,
+  "formula": "C7H8N4O2",
+  "mw": 180.16,
+  "hmdb": "HMDB0002825"
+ },
+ "theophylline": {
+  "name": "Theophylline",
+  "kind": "molecule",
+  "cid": 2153,
+  "formula": "C7H8N4O2",
+  "mw": 180.16,
+  "hmdb": "HMDB0001889"
+ },
+ "thf": {
+  "name": "Tetrahydrofolate",
+  "kind": "molecule",
+  "cid": 135444742,
+  "formula": "C19H23N7O6",
+  "mw": 445.4,
+  "hmdb": "HMDB0001846"
+ },
+ "thiamine": {
+  "name": "Thiamine",
+  "kind": "molecule",
+  "cid": 1130,
+  "formula": "C12H17N4OS+",
+  "mw": 265.36,
+  "hmdb": "HMDB0000235"
+ },
+ "threonine": {
+  "name": "L-Threonine",
+  "kind": "molecule",
+  "cid": 6288,
+  "formula": "C4H9NO3",
+  "mw": 119.12,
+  "hmdb": "HMDB0000167"
+ },
+ "thyroxine": {
+  "name": "Thyroxine (T4)",
+  "kind": "molecule",
+  "cid": 5819,
+  "formula": "C15H11I4NO4",
+  "mw": 776.87,
+  "hmdb": "HMDB0000248"
+ },
+ "tma": {
+  "name": "Trimethylamine",
+  "kind": "molecule",
+  "cid": 1146,
+  "formula": "C3H9N",
+  "mw": 59.11,
+  "hmdb": "HMDB0000906"
+ },
+ "tmao": {
+  "name": "TMAO",
+  "kind": "molecule",
+  "cid": 1145,
+  "formula": "C3H9NO",
+  "mw": 75.11,
+  "hmdb": "HMDB0000925"
+ },
+ "tocopherol": {
+  "name": "α-Tocopherol",
+  "kind": "molecule",
+  "cid": 14985,
+  "formula": "C29H50O2",
+  "mw": 430.7,
+  "hmdb": "HMDB0001893"
+ },
+ "tpp": {
+  "name": "Thiamine pyrophosphate",
+  "kind": "molecule",
+  "cid": 5431,
+  "formula": "C12H18N4O7P2S",
+  "mw": 424.31,
+  "hmdb": "HMDB0001372"
+ },
+ "transferrin": {
+  "name": "Transferrin",
+  "kind": "macro"
+ },
+ "triglyceride": {
+  "name": "Triglycerides",
+  "kind": "class"
+ },
+ "tryptophan": {
+  "name": "L-Tryptophan",
+  "kind": "molecule",
+  "cid": 6305,
+  "formula": "C11H12N2O2",
+  "mw": 204.22,
+  "hmdb": "HMDB0000929"
+ },
+ "txa2": {
+  "name": "Thromboxane A₂",
+  "kind": "molecule",
+  "cid": 5280497,
+  "formula": "C20H32O5",
+  "mw": 352.5,
+  "hmdb": "HMDB0001452"
+ },
+ "tyrosine": {
+  "name": "L-Tyrosine",
+  "kind": "molecule",
+  "cid": 6057,
+  "formula": "C9H11NO3",
+  "mw": 181.19,
+  "hmdb": "HMDB0000158"
+ },
+ "urea": {
+  "name": "Urea",
+  "kind": "molecule",
+  "cid": 1176,
+  "formula": "CH4N2O",
+  "mw": 60.056,
+  "hmdb": "HMDB0000294"
+ },
+ "uricacid": {
+  "name": "Uric acid",
+  "kind": "molecule",
+  "cid": 1175,
+  "formula": "C5H4N4O3",
+  "mw": 168.11,
+  "hmdb": "HMDB0000289"
+ },
+ "urobilin": {
+  "name": "Urobilin",
+  "kind": "molecule",
+  "cid": 5280819,
+  "formula": "C33H42N4O6",
+  "mw": 590.7
+ },
+ "valine": {
+  "name": "L-Valine",
+  "kind": "molecule",
+  "cid": 6287,
+  "formula": "C5H11NO2",
+  "mw": 117.15,
+  "hmdb": "HMDB0000883"
+ },
+ "vasopressin": {
+  "name": "Vasopressin (ADH)",
+  "kind": "macro"
+ },
+ "water": {
+  "name": "Water",
+  "kind": "molecule",
+  "cid": 962,
+  "formula": "H2O",
+  "mw": 18.015,
+  "hmdb": "HMDB0002111"
+ },
+ "zinc": {
+  "name": "Zinc (Zn²⁺)",
+  "kind": "ion",
+  "cid": 32051,
+  "formula": "Zn+2",
+  "mw": 65.4,
+  "hmdb": "HMDB0015532"
+ }
+}
